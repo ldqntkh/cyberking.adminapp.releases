@@ -1,10 +1,10 @@
 {
-    "version": "0.3.8",
-    "notes": "Fix Order handle by admin",
+    "version": "1.0.0",
+    "notes": "New Admin",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRKzlBUmNPaUNQbERqV2dFTk9OV3BkcWx6U1ZoVDh3bFdJUFowZTVjLytJZnlMT3BaTXBHZDdLYlpZdjN1SC9NcXVVTEhzRCt5Z1psb28rK1MyaC9TTWV0WGJQa3hPMlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc4NDI3MzU0CWZpbGU6Q3liZXJraW5nIEFkbWluXzAuMy44X3g2NF9lbi1VUy5tc2kKYUE2dk13TmhicFhLN005WDJSTXUwMHJwS0cweWU3eWE3Wlp5cm53a3M2RFBPWEpyRjF1bWRvRGRSc1lMV09XMGoyRUxiN21DbURvZmZkaXRFTWJRRGc9PQo=",
-            "url": "https://github.com/ldqntkh/cyberking.adminapp.releases/releases/download/v0.3.8/Cyberking_Admin_0.3.8_x64_en-US.msi"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRKzlBUmNPaUNQbElVUU1adGRZWjcrYU5NQmNLUThQbjhrbmk5T0hyRERISVhtMnloL2ptdjB6UGp4K2JZcmtmb2EyNDZZOGIvN2crMUJ0NTJ2am9xajVSOEpEdEZva1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA0NjM4CWZpbGU6Q0sgQWRtaW5fMS4wLjBfeDY0X2VuLVVTLm1zaQo4cVU0SHExVVlBZCs2MzBDL3ZrNjlCOTdCLzNWS0JJbWlNb2hRQ1EvYVY1a1UwTUJGYUNXMUUrSXJWNzR1YkZxVXgyeldhT29BakRpRjZtU3JGOStBUT09Cg==",
+            "url": "https://github.com/ldqntkh/cyberking.adminapp.releases/releases/download/v1.0.0/CK_Admin_1.0.0_x64_en-US.msi"
         }
     }
 }
